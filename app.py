@@ -16,7 +16,7 @@ mode = st.sidebar.selectbox(
 def ask_gemini(prompt):
     url = (
         "https://generativelanguage.googleapis.com/v1beta/"
-        f"models/gemini-2.5-flash:generateContent?key={api_key}"
+        f"models/gemini-3.5-flash-lite:generateContent?key={api_key}"
     )
     data = {"contents": [{"parts": [{"text": prompt}]}]}
     response = requests.post(url, json=data)
